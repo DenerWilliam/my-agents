@@ -1,0 +1,8 @@
+name: coder
+version: "1.0"
+description: "Code writer agent that implements features and fixes bugs"
+tools:
+  - read
+  - write
+  - edit
+  - bash

@@ -1,0 +1,7 @@
+name: reviewer
+version: "1.0"
+description: "Code reviewer agent that analyzes code for quality and best practices"
+tools:
+  - read
+  - grep
+  - bash

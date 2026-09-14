@@ -1,0 +1,10 @@
+{
+  "name": "opencode",
+  "version": "1.0",
+  "agents": ["reviewer", "coder"],
+  "skills": ["code-review"],
+  "settings": {
+    "default_agent": "coder",
+    "auto_review": true
+  }
+}
