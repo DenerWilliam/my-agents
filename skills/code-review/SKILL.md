@@ -1,9 +1,10 @@
 ---
 name: code-review
 description: "Review code for quality and best practices"
-allowed-tools:
-  - read
-  - grep
+allowed-tools: Bash(git:*),Read,Grep,Glob
+metadata:
+  author: agents-tool
+  version: "1.0"
 ---
 
 # Code Review Skill
