@@ -42,3 +42,4 @@ my-agents/
     └── opencode/
         └── config.json
 ```
+essa nova linha não tinha
